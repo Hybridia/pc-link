@@ -10,6 +10,8 @@ See at a glance that your Mac is connected to your Windows PC, and copy files be
 
 Green means connected on your home network, blue means connected through Tailscale, red means not connected.
 
+> **Early version (0.1).** The Windows setup script has not been tested on many PCs yet. Read what it changes below before you run it, and please report problems under Issues.
+
 It uses SSH, which comes with both systems. PC Link has no server or account of its own.
 
 ## Before you start
